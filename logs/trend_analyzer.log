@@ -1,0 +1,40 @@
+2026-03-19 13:33:36 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 13:43:45 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 13:47:59 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 13:52:06 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 15:23:12 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 15:26:31 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 15:26:33 | trend_analyzer | ERROR | 趋势分析失败：object of type 'float' has no len()
+Traceback (most recent call last):
+  File "F:\白银量化系统\scalper V1.0\strategy\trend_analysis.py", line 105, in analyze
+    data["htf_close"] = data["close"][::4] if len(data["close"]) >= 4 else data["close"]
+                                              ~~~^^^^^^^^^^^^^^^
+TypeError: object of type 'float' has no len()
+2026-03-19 15:26:38 | trend_analyzer | ERROR | 趋势分析失败：object of type 'float' has no len()
+Traceback (most recent call last):
+  File "F:\白银量化系统\scalper V1.0\strategy\trend_analysis.py", line 105, in analyze
+    data["htf_close"] = data["close"][::4] if len(data["close"]) >= 4 else data["close"]
+                                              ~~~^^^^^^^^^^^^^^^
+TypeError: object of type 'float' has no len()
+2026-03-19 15:26:43 | trend_analyzer | ERROR | 趋势分析失败：object of type 'float' has no len()
+Traceback (most recent call last):
+  File "F:\白银量化系统\scalper V1.0\strategy\trend_analysis.py", line 105, in analyze
+    data["htf_close"] = data["close"][::4] if len(data["close"]) >= 4 else data["close"]
+                                              ~~~^^^^^^^^^^^^^^^
+TypeError: object of type 'float' has no len()
+2026-03-19 15:47:45 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 15:47:47 | trend_analyzer | ERROR | 趋势分析失败：object of type 'float' has no len()
+Traceback (most recent call last):
+  File "F:\白银量化系统\scalper V1.0\strategy\trend_analysis.py", line 105, in analyze
+    data["htf_close"] = data["close"][::4] if len(data["close"]) >= 4 else data["close"]
+                                              ~~~^^^^^^^^^^^^^^^
+TypeError: object of type 'float' has no len()
+2026-03-19 15:47:49 | trend_analyzer | ERROR | 趋势分析失败：object of type 'float' has no len()
+Traceback (most recent call last):
+  File "F:\白银量化系统\scalper V1.0\strategy\trend_analysis.py", line 105, in analyze
+    data["htf_close"] = data["close"][::4] if len(data["close"]) >= 4 else data["close"]
+                                              ~~~^^^^^^^^^^^^^^^
+TypeError: object of type 'float' has no len()
+2026-03-19 15:56:16 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 15:58:40 | trend_analyzer | INFO | 初始化趋势分析模块（基于均线+高周期斜率）...
+2026-03-19 15:58:41 | trend_analyzer | DEBUG | 趋势分析完成 | 均线趋势：空头 | 综合评分：-0.65
