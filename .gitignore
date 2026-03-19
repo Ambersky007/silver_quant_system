@@ -1,0 +1,7 @@
+.venv/ 
+logs/ 
+__pycache__/ 
+*.log 
+config.py 
+.idea/ 
+*.pyc 
